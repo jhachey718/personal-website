@@ -1,5 +1,5 @@
-import { site } from '../content';
-import SiteLinks from './SiteLinks';
+import { site } from "../content";
+import SiteLinks from "./SiteLinks";
 
 export default function Contact() {
   return (

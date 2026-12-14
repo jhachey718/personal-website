@@ -1,5 +1,5 @@
-import { projects } from '../content';
-import ProjectEntry from './ProjectEntry';
+import { projects } from "../content";
+import ProjectEntry from "./ProjectEntry";
 
 export default function Projects() {
   return (

@@ -1,5 +1,5 @@
-import { Fragment } from 'react';
-import { about, skills } from '../content';
+import { Fragment } from "react";
+import { about, skills } from "../content";
 
 export default function About() {
   return (
@@ -16,7 +16,7 @@ export default function About() {
             {skills.map((skill) => (
               <Fragment key={skill.group}>
                 <dt>{skill.group}</dt>
-                <dd>{skill.items.join(', ')}</dd>
+                <dd>{skill.items.join(", ")}</dd>
               </Fragment>
             ))}
           </dl>
