@@ -27,7 +27,7 @@ export const site = {
   email: "jhachey718@gmail.com",
   contactNote:
     "Open to software developer or any computer science adjacent roles. Email is the quickest way to reach me.",
-  resumeHref: "/resume.pdf",
+  resumeHref: "resume.pdf",
   links: [
     { label: "GitHub", href: "https://github.com/jhachey718" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/jacobshachey/" },
